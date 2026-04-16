@@ -1,0 +1,512 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1858BBCA4FC7D0B85DDAD847 /* CompositionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5856196B23BD62868DFE5FF1 /* CompositionService.swift */; };
+		1A90484C6F4C461A6B6576E9 /* EditDecisionListTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB043DCA68797F3792467EA2 /* EditDecisionListTests.swift */; };
+		1C4DCB0277069DCE93C261B2 /* TimeFormatting.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D2E3A56BB01D939FFA4BCBB /* TimeFormatting.swift */; };
+		4143C0C9870FB50040789B46 /* TranscriptInspectorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E22FC50C8C62F2B91BF8B2 /* TranscriptInspectorView.swift */; };
+		45770BD2FD8184B69D39420A /* TimelineTypes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 65DE103DC107B097A4F8CFA2 /* TimelineTypes.swift */; };
+		46E517BC9D68F9F308EA1263 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C1DAB35D0CAB81082FCC568 /* ContentView.swift */; };
+		4C4F2355F3CD9BAD56162CE8 /* StatusBannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28C088283DFFD17F8935BBEB /* StatusBannerView.swift */; };
+		4DDAB7E4DCDFBED10C91A12C /* TranscriptSegmentation.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5802B4B6E1B8C1A2C597CF8 /* TranscriptSegmentation.swift */; };
+		584C4782D3491936A843486F /* BuddyCutApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E329AFD1D64C5C99B5B08B8 /* BuddyCutApp.swift */; };
+		64B05B1B0F076F6B8616E41E /* BuddyCutTelemetry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E0B746210D5B84618FA9AC6 /* BuddyCutTelemetry.swift */; };
+		6FF61D551C457E62E937CA6E /* ExportService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 913D30A933209C0FAFB0D1B2 /* ExportService.swift */; };
+		74FB08CD8F5642E102FC5B0F /* TranscriptEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74628A17933D7A129CC0E1F4 /* TranscriptEditorView.swift */; };
+		88A36A71A6D37C8F582305A3 /* Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 172D37FDA009250AC9F787CE /* Extensions.swift */; };
+		BEF702316C1FB91CBA307D33 /* AudioEnvelopeService.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1D729D0E24D229A91272AAB /* AudioEnvelopeService.swift */; };
+		C47DACBD1FB916EE9F85D9DC /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B327A03FDD9E24F86F6B70A /* SettingsView.swift */; };
+		CEC0272D05B452C8B7F15D80 /* PlayerDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19C8B8997CD40E96379CCC44 /* PlayerDetailView.swift */; };
+		D91975786DECB276A8676B11 /* TranscriptionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA490B26D2AC04FFE52B8836 /* TranscriptionService.swift */; };
+		D91D3D6290641F3555E1323A /* KeychainService.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA2476629B43C5FEAAE254B6 /* KeychainService.swift */; };
+		F24CCFB6886EB9E885F67C6E /* ControlsSidebarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF71869B6669E3A75FA93AB6 /* ControlsSidebarView.swift */; };
+		F7C797DD1D02FFDF0D7628F3 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C8C1B53DB701D0D6F80BC1B /* AppModel.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		C1000A7AED972D3997CE883C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B851AE4238C0B860F17F6BC3 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A1170B82EFDD65B96199D653;
+			remoteInfo = BuddyCut;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		05EF05069C6D10FC2E055739 /* BuddyCutTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BuddyCutTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		172D37FDA009250AC9F787CE /* Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Extensions.swift; sourceTree = "<group>"; };
+		19C8B8997CD40E96379CCC44 /* PlayerDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerDetailView.swift; sourceTree = "<group>"; };
+		1C8C1B53DB701D0D6F80BC1B /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		1D2E3A56BB01D939FFA4BCBB /* TimeFormatting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimeFormatting.swift; sourceTree = "<group>"; };
+		28C088283DFFD17F8935BBEB /* StatusBannerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusBannerView.swift; sourceTree = "<group>"; };
+		2E0B746210D5B84618FA9AC6 /* BuddyCutTelemetry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BuddyCutTelemetry.swift; sourceTree = "<group>"; };
+		3B327A03FDD9E24F86F6B70A /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		3E329AFD1D64C5C99B5B08B8 /* BuddyCutApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BuddyCutApp.swift; sourceTree = "<group>"; };
+		4C1DAB35D0CAB81082FCC568 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		5856196B23BD62868DFE5FF1 /* CompositionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompositionService.swift; sourceTree = "<group>"; };
+		65DE103DC107B097A4F8CFA2 /* TimelineTypes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimelineTypes.swift; sourceTree = "<group>"; };
+		70E22FC50C8C62F2B91BF8B2 /* TranscriptInspectorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranscriptInspectorView.swift; sourceTree = "<group>"; };
+		74628A17933D7A129CC0E1F4 /* TranscriptEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranscriptEditorView.swift; sourceTree = "<group>"; };
+		913D30A933209C0FAFB0D1B2 /* ExportService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExportService.swift; sourceTree = "<group>"; };
+		BA490B26D2AC04FFE52B8836 /* TranscriptionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranscriptionService.swift; sourceTree = "<group>"; };
+		BF71869B6669E3A75FA93AB6 /* ControlsSidebarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ControlsSidebarView.swift; sourceTree = "<group>"; };
+		C1D729D0E24D229A91272AAB /* AudioEnvelopeService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioEnvelopeService.swift; sourceTree = "<group>"; };
+		C93A404574112808CAF110E5 /* BuddyCut.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BuddyCut.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CB043DCA68797F3792467EA2 /* EditDecisionListTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditDecisionListTests.swift; sourceTree = "<group>"; };
+		D5802B4B6E1B8C1A2C597CF8 /* TranscriptSegmentation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranscriptSegmentation.swift; sourceTree = "<group>"; };
+		DA2476629B43C5FEAAE254B6 /* KeychainService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainService.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		12380CD9D682B4374982C476 /* Stores */ = {
+			isa = PBXGroup;
+			children = (
+				1C8C1B53DB701D0D6F80BC1B /* AppModel.swift */,
+			);
+			path = Stores;
+			sourceTree = "<group>";
+		};
+		6F816DA5E27B19516A3DD12E = {
+			isa = PBXGroup;
+			children = (
+				B98F1B8D53B20F360998E37A /* App */,
+				896FE2296BDF1858198B274E /* BuddyCutTests */,
+				FEDBDB7F9208DA139D782CDF /* Models */,
+				E44692FE74B33C8F94F61688 /* Services */,
+				12380CD9D682B4374982C476 /* Stores */,
+				A34BC09B783850479326438E /* Support */,
+				C1F4C6466088E19FB73BBA24 /* Views */,
+				8A3A5811F4ADCF21DB9AA34B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		896FE2296BDF1858198B274E /* BuddyCutTests */ = {
+			isa = PBXGroup;
+			children = (
+				CB043DCA68797F3792467EA2 /* EditDecisionListTests.swift */,
+			);
+			name = BuddyCutTests;
+			path = Tests/BuddyCutTests;
+			sourceTree = "<group>";
+		};
+		8A3A5811F4ADCF21DB9AA34B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C93A404574112808CAF110E5 /* BuddyCut.app */,
+				05EF05069C6D10FC2E055739 /* BuddyCutTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A34BC09B783850479326438E /* Support */ = {
+			isa = PBXGroup;
+			children = (
+				2E0B746210D5B84618FA9AC6 /* BuddyCutTelemetry.swift */,
+				172D37FDA009250AC9F787CE /* Extensions.swift */,
+				1D2E3A56BB01D939FFA4BCBB /* TimeFormatting.swift */,
+				D5802B4B6E1B8C1A2C597CF8 /* TranscriptSegmentation.swift */,
+			);
+			path = Support;
+			sourceTree = "<group>";
+		};
+		B98F1B8D53B20F360998E37A /* App */ = {
+			isa = PBXGroup;
+			children = (
+				3E329AFD1D64C5C99B5B08B8 /* BuddyCutApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		C1F4C6466088E19FB73BBA24 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				4C1DAB35D0CAB81082FCC568 /* ContentView.swift */,
+				BF71869B6669E3A75FA93AB6 /* ControlsSidebarView.swift */,
+				19C8B8997CD40E96379CCC44 /* PlayerDetailView.swift */,
+				3B327A03FDD9E24F86F6B70A /* SettingsView.swift */,
+				28C088283DFFD17F8935BBEB /* StatusBannerView.swift */,
+				74628A17933D7A129CC0E1F4 /* TranscriptEditorView.swift */,
+				70E22FC50C8C62F2B91BF8B2 /* TranscriptInspectorView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		E44692FE74B33C8F94F61688 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				C1D729D0E24D229A91272AAB /* AudioEnvelopeService.swift */,
+				5856196B23BD62868DFE5FF1 /* CompositionService.swift */,
+				913D30A933209C0FAFB0D1B2 /* ExportService.swift */,
+				DA2476629B43C5FEAAE254B6 /* KeychainService.swift */,
+				BA490B26D2AC04FFE52B8836 /* TranscriptionService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		FEDBDB7F9208DA139D782CDF /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				65DE103DC107B097A4F8CFA2 /* TimelineTypes.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A1170B82EFDD65B96199D653 /* BuddyCut */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1BF8A7AF8FB6ADF8AC7B4A75 /* Build configuration list for PBXNativeTarget "BuddyCut" */;
+			buildPhases = (
+				12B9AF10B251C47F15CA04C8 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BuddyCut;
+			packageProductDependencies = (
+			);
+			productName = BuddyCut;
+			productReference = C93A404574112808CAF110E5 /* BuddyCut.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D5507529B4C74ADDD5EC6551 /* BuddyCutTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8291BEBBA2ED69BD943F21F5 /* Build configuration list for PBXNativeTarget "BuddyCutTests" */;
+			buildPhases = (
+				CF5C10F9FE422706E83A664A /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4F5090DF7AE3006D9A69D33C /* PBXTargetDependency */,
+			);
+			name = BuddyCutTests;
+			packageProductDependencies = (
+			);
+			productName = BuddyCutTests;
+			productReference = 05EF05069C6D10FC2E055739 /* BuddyCutTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B851AE4238C0B860F17F6BC3 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+			};
+			buildConfigurationList = 154A9D410196EE3A74357D12 /* Build configuration list for PBXProject "BuddyCut" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 6F816DA5E27B19516A3DD12E;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A1170B82EFDD65B96199D653 /* BuddyCut */,
+				D5507529B4C74ADDD5EC6551 /* BuddyCutTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		12B9AF10B251C47F15CA04C8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F7C797DD1D02FFDF0D7628F3 /* AppModel.swift in Sources */,
+				BEF702316C1FB91CBA307D33 /* AudioEnvelopeService.swift in Sources */,
+				584C4782D3491936A843486F /* BuddyCutApp.swift in Sources */,
+				64B05B1B0F076F6B8616E41E /* BuddyCutTelemetry.swift in Sources */,
+				1858BBCA4FC7D0B85DDAD847 /* CompositionService.swift in Sources */,
+				46E517BC9D68F9F308EA1263 /* ContentView.swift in Sources */,
+				F24CCFB6886EB9E885F67C6E /* ControlsSidebarView.swift in Sources */,
+				6FF61D551C457E62E937CA6E /* ExportService.swift in Sources */,
+				88A36A71A6D37C8F582305A3 /* Extensions.swift in Sources */,
+				D91D3D6290641F3555E1323A /* KeychainService.swift in Sources */,
+				CEC0272D05B452C8B7F15D80 /* PlayerDetailView.swift in Sources */,
+				C47DACBD1FB916EE9F85D9DC /* SettingsView.swift in Sources */,
+				4C4F2355F3CD9BAD56162CE8 /* StatusBannerView.swift in Sources */,
+				1C4DCB0277069DCE93C261B2 /* TimeFormatting.swift in Sources */,
+				45770BD2FD8184B69D39420A /* TimelineTypes.swift in Sources */,
+				74FB08CD8F5642E102FC5B0F /* TranscriptEditorView.swift in Sources */,
+				4143C0C9870FB50040789B46 /* TranscriptInspectorView.swift in Sources */,
+				4DDAB7E4DCDFBED10C91A12C /* TranscriptSegmentation.swift in Sources */,
+				D91975786DECB276A8676B11 /* TranscriptionService.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CF5C10F9FE422706E83A664A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1A90484C6F4C461A6B6576E9 /* EditDecisionListTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		4F5090DF7AE3006D9A69D33C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A1170B82EFDD65B96199D653 /* BuddyCut */;
+			targetProxy = C1000A7AED972D3997CE883C /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		09FB87675BF45F7DAA3D186F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_NAME = BuddyCutTests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BuddyCut.app/Contents/MacOS/BuddyCut";
+			};
+			name = Release;
+		};
+		279115138005CA471C4B4B63 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = BuddyCut;
+				INFOPLIST_KEY_CFBundleShortVersionString = 0.1.0;
+				INFOPLIST_KEY_CFBundleVersion = 1;
+				INFOPLIST_KEY_LSMinimumSystemVersion = 15.0;
+				INFOPLIST_KEY_NSHumanReadableCopyright = BuddyCut;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_NAME = BuddyCut;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		637FEDFF1ED92977F7671ECA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.buddycut.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SUPPORTED_PLATFORMS = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		D195EE1611CEBD2799F21346 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = BuddyCut;
+				INFOPLIST_KEY_CFBundleShortVersionString = 0.1.0;
+				INFOPLIST_KEY_CFBundleVersion = 1;
+				INFOPLIST_KEY_LSMinimumSystemVersion = 15.0;
+				INFOPLIST_KEY_NSHumanReadableCopyright = BuddyCut;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_NAME = BuddyCut;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		EB7125E6E2F622A0E8A97A2F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.buddycut.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SUPPORTED_PLATFORMS = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		F7FD94191A4427D508729705 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_NAME = BuddyCutTests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BuddyCut.app/Contents/MacOS/BuddyCut";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		154A9D410196EE3A74357D12 /* Build configuration list for PBXProject "BuddyCut" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EB7125E6E2F622A0E8A97A2F /* Debug */,
+				637FEDFF1ED92977F7671ECA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		1BF8A7AF8FB6ADF8AC7B4A75 /* Build configuration list for PBXNativeTarget "BuddyCut" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				279115138005CA471C4B4B63 /* Debug */,
+				D195EE1611CEBD2799F21346 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		8291BEBBA2ED69BD943F21F5 /* Build configuration list for PBXNativeTarget "BuddyCutTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F7FD94191A4427D508729705 /* Debug */,
+				09FB87675BF45F7DAA3D186F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = B851AE4238C0B860F17F6BC3 /* Project object */;
+}

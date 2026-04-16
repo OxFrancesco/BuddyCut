@@ -1,0 +1,48 @@
+name: BuddyCut
+options:
+  deploymentTarget:
+    macOS: "15.0"
+settings:
+  base:
+    PRODUCT_BUNDLE_IDENTIFIER: com.buddycut.app
+    SWIFT_VERSION: 6.0
+    MACOSX_DEPLOYMENT_TARGET: "15.0"
+    ARCHS: arm64
+    SUPPORTED_PLATFORMS: macosx
+    CODE_SIGNING_ALLOWED: NO
+    CODE_SIGNING_REQUIRED: NO
+targets:
+  BuddyCut:
+    type: application
+    platform: macOS
+    sources:
+      - App
+      - Models
+      - Stores
+      - Services
+      - Support
+      - Views
+    settings:
+      base:
+        PRODUCT_NAME: BuddyCut
+        INFOPLIST_KEY_CFBundleDisplayName: BuddyCut
+        INFOPLIST_KEY_CFBundleShortVersionString: "0.1.0"
+        INFOPLIST_KEY_CFBundleVersion: "1"
+        INFOPLIST_KEY_LSMinimumSystemVersion: "15.0"
+        INFOPLIST_KEY_NSHumanReadableCopyright: "BuddyCut"
+        INFOPLIST_KEY_NSPrincipalClass: NSApplication
+        GENERATE_INFOPLIST_FILE: YES
+    scheme:
+      testTargets:
+        - BuddyCutTests
+  BuddyCutTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources:
+      - Tests/BuddyCutTests
+    dependencies:
+      - target: BuddyCut
+    settings:
+      base:
+        PRODUCT_NAME: BuddyCutTests
+        GENERATE_INFOPLIST_FILE: YES
